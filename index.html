@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transport Services Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Transport Services Management System</h1>
+  </header>
+
+  <div class="navbar">
+    <button onclick="show('dashboard')">Dashboard</button>
+    <button onclick="show('vehicles')">Vehicles</button>
+    <button onclick="show('routes')">Routes</button>
+    <button onclick="show('schedules')">Schedules</button>
+    <button onclick="show('about')">About</button>
+  </div>
+
+  <main>
+    <!-- Dashboard -->
+    <section id="dashboard" class="page">
+      <div class="card">
+        <h2>Dashboard</h2>
+        <p>Total Vehicles: <span id="vehicleCount">0</span></p>
+        <p>Total Routes: <span id="routeCount">0</span></p>
+        <p>Total Schedules: <span id="scheduleCount">0</span></p>
+      </div>
+    </section>
+
+    <!-- Vehicles -->
+    <section id="vehicles" class="page" style="display:none;">
+      <div class="card">
+        <h2>Vehicles</h2>
+        <input id="plate" maxlength="9" placeholder="Plate (9 chars)" />
+        <input id="model" placeholder="Model" />
+        <input id="driver" placeholder="Driver Name" />
+        <button onclick="addVehicle()">Add Vehicle</button>
+        <ul id="vehicleList"></ul>
+      </div>
+    </section>
+
+    <!-- Routes -->
+    <section id="routes" class="page" style="display:none;">
+      <div class="card">
+        <h2>Routes</h2>
+        <input id="rname" placeholder="Route Name" />
+        <input id="start" placeholder="Start Point" />
+        <input id="end" placeholder="End Point" />
+        <button onclick="addRoute()">Add Route</button>
+        <ul id="routeList"></ul>
+      </div>
+    </section>
+
+    <!-- Schedules -->
+    <section id="schedules" class="page" style="display:none;">
+      <div class="card">
+        <h2>Schedules</h2>
+        <select id="vselect"></select>
+        <select id="rselect"></select>
+        <input id="time" type="datetime-local" />
+        <button onclick="addSchedule()">Add Schedule</button>
+        <ul id="scheduleList"></ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="page" style="display:none;">
+      <div class="card">
+        <h2>About</h2>
+        <p><b>Created by:</b> 24CS109, 24CS073, 24CS074</p>
+        <p>This system manages Vehicles, Routes, and Schedules using simple JavaScript.</p>
+
+        <div class="project-info">
+          <h3>Project Information</h3>
+          <p><b>Project Name:</b> Transport Services Management System</p>
+          <p><b>Status:</b> Professiona Build</p>
+          <p><b>Description:</b> A comprehensive system for managing vehicles, routes, and schedules in transportation services.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Transport Services. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>http://127.0.0.1:3000/Practise Codes/JS PRACTISE/index.html?serverWindowId=816d47e5-41b5-4bab-a7d5-a194b1184b7d
